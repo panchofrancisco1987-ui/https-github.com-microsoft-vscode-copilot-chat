@@ -9,6 +9,7 @@ import './createDirectoryTool';
 import './createFileTool';
 import './docTool';
 import './editNotebookTool';
+import './executionSubagentTool';
 import './findFilesTool';
 import './findTestsFilesTool';
 import './findTextInFilesTool';
@@ -39,3 +40,4 @@ import './toolReplayTool';
 import './usagesTool';
 import './vscodeAPITool';
 import './vscodeCmdTool';
+
